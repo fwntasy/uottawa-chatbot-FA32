@@ -1,0 +1,5 @@
+data/feedback.jsonl
+# Piper TTS
+/piper-env/
+/voices/*.onnx
+.chatbot-pids-windows/

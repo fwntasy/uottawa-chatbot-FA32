@@ -1,0 +1,63 @@
+
+# Dépendances Node.js
+node_modules/
+
+# Compilation du frontend
+dist/
+.vite/
+
+# Environnements Python
+/piper-env/
+__pycache__/
+*.pyc
+.venv/
+
+# Bases de données
+/backend/chroma_data/
+/backend/data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Ressources vocales
+/voices/
+
+# Ressources 3D à distribuer séparément
+/mascot-assets/*.fbx
+/mascot-assets/*.glb
+/mascot-assets/*.png
+/frontend/public/mascot/
+
+# Exécutables externes
+*.exe
+
+# Configuration privée
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Journaux et résultats bruts
+/logs/
+/resultats-essais-finaux/
+*.log
+
+# Processus du chatbot
+/.chatbot-pids*
+*.pid
+
+# États temporaires d'indexation
+crawler-state.json
+crawler-failures.json
+reindex-state*.json
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
